@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#101a30">
+    <title>AskMyDocs — your documents, answered</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+  </head>
+  <body class="auth-page">
+    <main class="auth-shell">
+      <section class="brand-panel">
+        <a class="brand" href="/" aria-label="AskMyDocs home">
+          <span class="brand-mark">A</span>
+          <span>AskMyDocs</span>
+        </a>
+        <div class="brand-copy">
+          <p class="eyebrow">YOUR KNOWLEDGE, IN CONTEXT</p>
+          <h1>Answers that show their work.</h1>
+          <p>Bring your documents together. Ask a question. Get a clear answer with the sources right beside it.</p>
+          <div class="trust-note"><span class="pulse-dot"></span> Private by design · grounded in your files</div>
+        </div>
+        <div class="brand-orbit orbit-one"></div>
+        <div class="brand-orbit orbit-two"></div>
+      </section>
+
+      <section class="auth-panel">
+        <div class="mobile-brand"><span class="brand-mark">A</span> AskMyDocs</div>
+        <div class="auth-card">
+          <p class="eyebrow" id="auth-eyebrow">WELCOME BACK</p>
+          <h2 id="auth-title">Sign in to your library</h2>
+          <p class="muted" id="auth-description">Your documents are right where you left them.</p>
+          <form id="auth-form">
+            <label for="email">Email address</label>
+            <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+            <label for="password">Password</label>
+            <input id="password" name="password" type="password" autocomplete="current-password" minlength="12" required>
+            <p class="form-error" id="auth-error" role="alert" hidden></p>
+            <button class="button button-primary full-width" type="submit" id="auth-submit">Sign in <span aria-hidden="true">→</span></button>
+          </form>
+          <p class="auth-switch"><span id="auth-switch-copy">New here?</span> <button type="button" class="text-button" id="auth-toggle">Create an account</button></p>
+          <p class="privacy-copy">Your workspace is private. Documents are only searchable by you.</p>
+        </div>
+        <footer class="auth-footer"><span>AskMyDocs</span><span>Grounded answers, with receipts.</span></footer>
+      </section>
+    </main>
+    <script src="/static/js/app.js" defer></script>
+  </body>
+</html>

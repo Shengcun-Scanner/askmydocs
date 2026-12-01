@@ -1,0 +1,1 @@
+"""AskMyDocs API application package."""
