@@ -5,19 +5,19 @@ from collections.abc import AsyncIterator
 from contextlib import asynccontextmanager
 from pathlib import Path
 
-from fastapi import FastAPI, Request
+# Why structlog? Structured JSON logs are greppable in production and play
+# nicely with log aggregators (Datadog, Grafana Loki, CloudWatch).
 import structlog
 
-logger = structlog.get_logger(__name__)
-
-# Why FastAPI? Its ASGI request handling, dependency system, and OpenAPI support
-# fit an async Python API while keeping the route layer explicit and testable.
+# Why FastAPI? Its ASGI request handling, dependency system, and OpenAPI
+# support fit an async Python API while keeping the route layer explicit.
+from fastapi import FastAPI, Request
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import FileResponse, JSONResponse
 from fastapi.staticfiles import StaticFiles
 
-# Why Redis asyncio client? Redis is an external I/O dependency; its async API
-# keeps startup, request caching, and shutdown from blocking the server loop.
+# Why Redis asyncio client? Redis is an external I/O dependency; its async
+# API keeps startup, request caching, and shutdown from blocking the loop.
 from redis.asyncio import Redis
 from starlette.middleware.base import RequestResponseEndpoint
 from starlette.responses import Response
@@ -34,6 +34,7 @@ from app.rag.reranker import CrossEncoderReranker
 from app.routers import auth, chat, documents, eval
 from app.schemas import HealthResponse
 
+logger = structlog.get_logger(__name__)
 settings = get_settings()
 
 _frontend_candidates = [
