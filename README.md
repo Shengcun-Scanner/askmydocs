@@ -2,12 +2,12 @@
 
 Ask questions about your documents and get grounded answers with inline source citations.
 
-[![CI](https://github.com/<UtkarshDutta004>/AskMyDocs/actions/workflows/ci.yml/badge.svg)](https://github.com/<UtkarshDutta004>/AskMyDocs/actions/workflows/ci.yml)
+[![CI](https://github.com/UtkarshDutta004/askMyDocs/actions/workflows/ci.yml/badge.svg)](https://github.com/UtkarshDutta004/askMyDocs/actions/workflows/ci.yml)
 [![Python 3.11](https://img.shields.io/badge/python-3.11-blue.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 ## Demo
-![AskMyDocs demo](docs/demo.gif)
+![askMyDocs demo](docs/demo.gif)
 
 ### Screenshots
 
