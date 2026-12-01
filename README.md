@@ -11,16 +11,16 @@ Ask questions about your documents and get grounded answers with inline source c
 
 ### Screenshots
 
-| Sign in | Chat with citations |
+| Sign in | Empty chat |
 |---|---|
 | ![Sign in](docs/screenshots/01-signin.png) | ![Chat empty](docs/screenshots/02-chat-empty.png) |
 
-| Upload | API docs |
+| Upload | Chat with citations |
 |---|---|
 | ![Upload](docs/screenshots/03-upload.png) | ![Chat answer](docs/screenshots/04-chat-answer.png) |
 
-| Eval dashboard | Eval dashboard |
-|---|
+| API docs | Eval dashboard |
+|---|---|
 | ![Swagger](docs/screenshots/05-api-docs.png) | ![Eval](docs/screenshots/06-eval.png) |
 
 ### Verification

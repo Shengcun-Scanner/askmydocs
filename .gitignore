@@ -44,3 +44,11 @@ uploads/
 htmlcov/
 
 .venv-eval/
+
+!.gitignore
+!.gitattributes
+!.editorconfig
+!.dockerignore
+!.env.example
+!.pre-commit-config.yaml
+!.github/
