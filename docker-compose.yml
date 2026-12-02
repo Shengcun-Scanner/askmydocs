@@ -23,7 +23,7 @@ services:
       timeout: 3s
       retries: 10
     ports:
-      - "6379:6379"
+      - "127.0.0.1:6379:6379"
 
   ollama:
     image: ollama/ollama:latest
